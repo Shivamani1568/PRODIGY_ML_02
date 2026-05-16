@@ -1,0 +1,351 @@
+CustomerID,Recency,Frequency,Monetary,AvgOrderValue,TrueSegment,Cluster
+1157,42,4,2985.43,746.36,Big-Ticket Rare,0
+1341,202,5,558.22,111.64,At-Risk / Lapsed,3
+1315,301,4,689.58,172.4,At-Risk / Lapsed,3
+1234,46,3,182.7,60.9,New / Low Value,2
+1155,71,4,1494.43,373.61,Big-Ticket Rare,0
+1274,26,5,276.88,55.38,New / Low Value,2
+1304,192,7,789.64,112.81,At-Risk / Lapsed,3
+1227,19,3,321.33,107.11,New / Low Value,2
+1278,29,2,368.59,184.29,New / Low Value,2
+1185,66,5,3538.4,707.68,Big-Ticket Rare,0
+1075,44,8,1549.11,193.64,Loyal Regulars,4
+1124,32,20,1742.48,87.12,Loyal Regulars,4
+1168,60,5,3015.17,603.03,Big-Ticket Rare,0
+1126,55,13,1526.33,117.41,Loyal Regulars,4
+1173,80,6,2766.83,461.14,Big-Ticket Rare,0
+1039,17,28,5832.1,208.29,VIP / Champions,1
+1297,241,7,778.17,111.17,At-Risk / Lapsed,3
+1077,32,18,1798.97,99.94,Loyal Regulars,4
+1056,8,23,3669.69,159.55,VIP / Champions,1
+1118,40,18,1859.91,103.33,Loyal Regulars,4
+1233,9,4,165.09,41.27,New / Low Value,2
+1045,9,30,4628.4,154.28,VIP / Champions,1
+1182,56,5,3034.8,606.96,Big-Ticket Rare,0
+1272,9,7,189.63,27.09,New / Low Value,2
+1082,43,14,1861.93,133.0,Loyal Regulars,4
+1025,16,21,4447.67,211.79,VIP / Champions,1
+1238,22,2,282.55,141.27,New / Low Value,2
+1009,19,18,4378.19,243.23,VIP / Champions,1
+1093,27,18,2235.74,124.21,Loyal Regulars,4
+1195,65,4,2664.61,666.15,Big-Ticket Rare,0
+1294,284,8,449.68,56.21,At-Risk / Lapsed,3
+1177,49,5,2110.62,422.12,Big-Ticket Rare,0
+1022,16,24,4895.16,203.96,VIP / Champions,1
+1119,44,19,2333.24,122.8,Loyal Regulars,4
+1282,169,6,456.6,76.1,At-Risk / Lapsed,3
+1055,22,39,4431.19,113.62,VIP / Champions,1
+1042,14,28,3557.46,127.05,VIP / Champions,1
+1030,10,21,3666.29,174.59,VIP / Champions,1
+1208,104,5,2627.86,525.57,Big-Ticket Rare,0
+1309,310,5,542.95,108.59,At-Risk / Lapsed,3
+1113,47,24,2541.01,105.88,Loyal Regulars,4
+1084,29,17,2141.55,125.97,Loyal Regulars,4
+1337,227,10,357.13,35.71,At-Risk / Lapsed,3
+1005,13,32,4669.09,145.91,VIP / Champions,1
+1249,31,5,199.49,39.9,New / Low Value,2
+1152,65,3,2763.46,921.15,Big-Ticket Rare,0
+1057,13,25,4292.24,171.69,VIP / Champions,1
+1288,191,5,605.81,121.16,At-Risk / Lapsed,3
+1073,43,11,1844.02,167.64,Loyal Regulars,4
+1323,267,9,1078.45,119.83,At-Risk / Lapsed,3
+1338,274,6,694.89,115.82,At-Risk / Lapsed,3
+1003,27,36,4310.78,119.74,VIP / Champions,1
+1108,56,17,2232.65,131.33,Loyal Regulars,4
+1109,40,15,1698.08,113.21,Loyal Regulars,4
+1240,14,3,364.45,121.48,New / Low Value,2
+1285,242,7,418.33,59.76,At-Risk / Lapsed,3
+1046,11,28,4483.94,160.14,VIP / Champions,1
+1203,74,5,3272.71,654.54,Big-Ticket Rare,0
+1072,46,22,2200.18,100.01,Loyal Regulars,4
+1114,17,12,2312.8,192.73,Loyal Regulars,4
+1176,68,3,2465.06,821.69,Big-Ticket Rare,0
+1033,7,24,4404.69,183.53,VIP / Champions,1
+1063,5,30,4832.28,161.08,VIP / Champions,1
+1339,183,3,859.42,286.47,At-Risk / Lapsed,3
+1076,26,15,1893.52,126.23,Loyal Regulars,4
+1094,61,16,2653.61,165.85,Loyal Regulars,4
+1181,71,3,2138.92,712.97,Big-Ticket Rare,0
+1179,46,4,2788.65,697.16,Big-Ticket Rare,0
+1199,92,4,2711.94,677.99,Big-Ticket Rare,0
+1326,246,7,657.6,93.94,At-Risk / Lapsed,3
+1228,18,2,273.69,136.84,New / Low Value,2
+1078,29,17,2012.95,118.41,Loyal Regulars,4
+1090,26,13,1908.58,146.81,Loyal Regulars,4
+1016,7,33,5319.46,161.2,VIP / Champions,1
+1066,14,24,4509.02,187.88,VIP / Champions,1
+1287,330,6,825.47,137.58,At-Risk / Lapsed,3
+1007,21,27,3407.73,126.21,VIP / Champions,1
+1110,20,16,1585.55,99.1,Loyal Regulars,4
+1202,38,6,3541.01,590.17,Big-Ticket Rare,0
+1310,212,3,913.48,304.49,At-Risk / Lapsed,3
+1312,158,7,1065.05,152.15,At-Risk / Lapsed,3
+1137,28,10,1940.49,194.05,Loyal Regulars,4
+1153,84,6,2490.45,415.07,Big-Ticket Rare,0
+1101,34,20,1690.21,84.51,Loyal Regulars,4
+1262,15,2,486.9,243.45,New / Low Value,2
+1060,11,20,4414.67,220.73,VIP / Champions,1
+1346,159,5,780.46,156.09,At-Risk / Lapsed,3
+1248,1,5,393.02,78.6,New / Low Value,2
+1250,32,2,263.18,131.59,New / Low Value,2
+1210,3,2,343.7,171.85,New / Low Value,2
+1314,219,10,997.19,99.72,At-Risk / Lapsed,3
+1017,18,30,4484.3,149.48,VIP / Champions,1
+1140,111,5,2744.89,548.98,Big-Ticket Rare,0
+1024,11,26,4778.03,183.77,VIP / Champions,1
+1307,235,7,777.03,111.0,At-Risk / Lapsed,3
+1331,243,9,316.28,35.14,At-Risk / Lapsed,3
+1222,17,2,314.22,157.11,New / Low Value,2
+1239,19,2,282.68,141.34,New / Low Value,2
+1345,222,2,826.73,413.37,At-Risk / Lapsed,3
+1197,76,5,2962.88,592.58,Big-Ticket Rare,0
+1132,49,17,1363.06,80.18,Loyal Regulars,4
+1258,29,2,287.41,143.7,New / Low Value,2
+1328,247,7,772.7,110.39,At-Risk / Lapsed,3
+1334,282,6,553.36,92.23,At-Risk / Lapsed,3
+1019,4,31,4593.93,148.19,VIP / Champions,1
+1139,30,15,1923.63,128.24,Loyal Regulars,4
+1079,36,14,1610.47,115.03,Loyal Regulars,4
+1116,50,21,1300.4,61.92,Loyal Regulars,4
+1018,8,25,3485.22,139.41,VIP / Champions,1
+1223,5,4,334.95,83.74,New / Low Value,2
+1104,21,21,1634.3,77.82,Loyal Regulars,4
+1271,32,3,197.32,65.77,New / Low Value,2
+1031,30,26,3710.51,142.71,VIP / Champions,1
+1254,6,4,372.87,93.22,New / Low Value,2
+1148,91,4,1664.6,416.15,Big-Ticket Rare,0
+1180,109,6,2978.49,496.42,Big-Ticket Rare,0
+1332,268,6,729.84,121.64,At-Risk / Lapsed,3
+1305,203,5,728.7,145.74,At-Risk / Lapsed,3
+1265,27,7,410.8,58.69,New / Low Value,2
+1163,68,4,3735.35,933.84,Big-Ticket Rare,0
+1059,23,25,3514.22,140.57,VIP / Champions,1
+1147,84,5,2095.96,419.19,Big-Ticket Rare,0
+1292,191,6,600.56,100.09,At-Risk / Lapsed,3
+1111,46,18,2072.17,115.12,Loyal Regulars,4
+1145,97,6,2395.96,399.33,Big-Ticket Rare,0
+1015,11,25,3771.39,150.86,VIP / Champions,1
+1220,17,3,295.99,98.66,New / Low Value,2
+1006,28,28,3457.83,123.49,VIP / Champions,1
+1253,16,3,297.69,99.23,New / Low Value,2
+1231,31,2,298.69,149.35,New / Low Value,2
+1010,11,27,4350.3,161.12,VIP / Champions,1
+1158,36,5,1860.71,372.14,Big-Ticket Rare,0
+1277,7,6,190.15,31.69,New / Low Value,2
+1081,13,14,2436.46,174.03,Loyal Regulars,4
+1219,7,6,335.86,55.98,New / Low Value,2
+1196,82,6,2654.7,442.45,Big-Ticket Rare,0
+1172,50,4,2839.49,709.87,Big-Ticket Rare,0
+1175,54,3,2344.99,781.66,Big-Ticket Rare,0
+1232,17,2,304.44,152.22,New / Low Value,2
+1329,270,7,445.44,63.63,At-Risk / Lapsed,3
+1092,36,19,2407.9,126.73,Loyal Regulars,4
+1069,10,22,6511.64,295.98,VIP / Champions,1
+1301,152,10,834.93,83.49,At-Risk / Lapsed,3
+1096,11,21,2205.31,105.01,Loyal Regulars,4
+1143,89,4,2436.99,609.25,Big-Ticket Rare,0
+1267,16,3,232.94,77.65,New / Low Value,2
+1097,37,14,1964.17,140.3,Loyal Regulars,4
+1344,229,5,615.47,123.09,At-Risk / Lapsed,3
+1068,18,32,4509.03,140.91,VIP / Champions,1
+1023,4,26,3707.59,142.6,VIP / Champions,1
+1037,1,29,5072.12,174.9,VIP / Champions,1
+1144,83,7,3200.61,457.23,Big-Ticket Rare,0
+1122,1,16,1901.84,118.86,Loyal Regulars,4
+1067,23,26,4508.27,173.4,VIP / Champions,1
+1279,18,6,260.74,43.46,New / Low Value,2
+1289,196,6,655.38,109.23,At-Risk / Lapsed,3
+1125,20,15,2118.0,141.2,Loyal Regulars,4
+1146,51,4,1580.94,395.23,Big-Ticket Rare,0
+1193,97,7,2037.26,291.04,Big-Ticket Rare,4
+1086,36,20,1978.43,98.92,Loyal Regulars,4
+1295,194,3,593.78,197.93,At-Risk / Lapsed,3
+1209,88,4,3147.1,786.77,Big-Ticket Rare,0
+1296,183,5,1009.54,201.91,At-Risk / Lapsed,3
+1165,83,6,2724.11,454.02,Big-Ticket Rare,0
+1266,18,4,422.16,105.54,New / Low Value,2
+1167,51,4,2175.08,543.77,Big-Ticket Rare,0
+1245,21,4,252.17,63.04,New / Low Value,2
+1244,13,5,240.9,48.18,New / Low Value,2
+1242,20,4,288.65,72.16,New / Low Value,2
+1129,37,14,2080.05,148.58,Loyal Regulars,4
+1038,4,29,4041.21,139.35,VIP / Champions,1
+1011,11,30,4407.87,146.93,VIP / Champions,1
+1225,17,5,377.27,75.45,New / Low Value,2
+1183,74,4,3277.82,819.45,Big-Ticket Rare,0
+1112,60,13,1437.92,110.61,Loyal Regulars,4
+1224,18,3,330.38,110.13,New / Low Value,2
+1255,12,2,146.3,73.15,New / Low Value,2
+1117,27,19,2373.86,124.94,Loyal Regulars,4
+1322,198,3,645.13,215.04,At-Risk / Lapsed,3
+1336,212,5,404.85,80.97,At-Risk / Lapsed,3
+1325,303,8,737.26,92.16,At-Risk / Lapsed,3
+1316,197,3,519.72,173.24,At-Risk / Lapsed,3
+1164,44,4,2690.93,672.73,Big-Ticket Rare,0
+1281,250,6,735.09,122.52,At-Risk / Lapsed,3
+1324,251,6,995.51,165.92,At-Risk / Lapsed,3
+1154,100,4,3014.7,753.68,Big-Ticket Rare,0
+1237,20,4,341.34,85.33,New / Low Value,2
+1002,20,28,3235.51,115.55,VIP / Champions,1
+1115,29,11,1735.79,157.8,Loyal Regulars,4
+1247,35,4,236.91,59.23,New / Low Value,2
+1194,103,2,3822.88,1911.44,Big-Ticket Rare,0
+1280,218,5,807.16,161.43,At-Risk / Lapsed,3
+1120,24,16,1341.95,83.87,Loyal Regulars,4
+1286,233,7,950.68,135.81,At-Risk / Lapsed,3
+1198,132,5,2840.5,568.1,Big-Ticket Rare,0
+1302,290,3,661.93,220.64,At-Risk / Lapsed,3
+1127,18,15,1850.17,123.34,Loyal Regulars,4
+1074,31,25,1893.34,75.73,Loyal Regulars,4
+1283,237,9,640.46,71.16,At-Risk / Lapsed,3
+1029,13,27,3747.76,138.81,VIP / Champions,1
+1083,16,19,2040.6,107.4,Loyal Regulars,4
+1290,192,8,691.68,86.46,At-Risk / Lapsed,3
+1107,27,15,2556.66,170.44,Loyal Regulars,4
+1229,27,3,130.51,43.5,New / Low Value,2
+1211,35,5,229.38,45.88,New / Low Value,2
+1133,35,14,2347.19,167.66,Loyal Regulars,4
+1184,68,4,2806.72,701.68,Big-Ticket Rare,0
+1256,9,3,304.03,101.34,New / Low Value,2
+1044,3,27,4065.92,150.59,VIP / Champions,1
+1321,196,7,535.26,76.47,At-Risk / Lapsed,3
+1065,26,36,3637.3,101.04,VIP / Champions,1
+1261,9,2,406.84,203.42,New / Low Value,2
+1085,48,13,1759.57,135.35,Loyal Regulars,4
+1186,82,4,2213.11,553.28,Big-Ticket Rare,0
+1070,42,16,2008.82,125.55,Loyal Regulars,4
+1159,69,4,3171.88,792.97,Big-Ticket Rare,0
+1012,17,35,3791.99,108.34,VIP / Champions,1
+1035,5,30,4696.31,156.54,VIP / Champions,1
+1028,10,28,4052.77,144.74,VIP / Champions,1
+1170,69,3,2635.78,878.59,Big-Ticket Rare,0
+1142,65,5,3035.56,607.11,Big-Ticket Rare,0
+1150,46,6,2609.21,434.87,Big-Ticket Rare,0
+1221,37,3,159.82,53.27,New / Low Value,2
+1131,18,17,1506.38,88.61,Loyal Regulars,4
+1246,17,3,299.99,100.0,New / Low Value,2
+1051,12,23,4713.84,204.95,VIP / Champions,1
+1095,43,16,1631.43,101.96,Loyal Regulars,4
+1268,27,2,242.18,121.09,New / Low Value,2
+1178,59,5,2377.85,475.57,Big-Ticket Rare,0
+1204,55,5,3396.59,679.32,Big-Ticket Rare,0
+1123,23,13,1916.44,147.42,Loyal Regulars,4
+1041,16,28,3685.71,131.63,VIP / Champions,1
+1089,43,19,1629.45,85.76,Loyal Regulars,4
+1333,273,7,779.44,111.35,At-Risk / Lapsed,3
+1206,57,4,2105.2,526.3,Big-Ticket Rare,0
+1136,37,10,2442.9,244.29,Loyal Regulars,4
+1026,6,29,4693.24,161.84,VIP / Champions,1
+1342,221,8,865.74,108.22,At-Risk / Lapsed,3
+1141,105,7,3637.7,519.67,Big-Ticket Rare,0
+1291,195,4,241.65,60.41,At-Risk / Lapsed,3
+1004,13,15,4355.93,290.4,VIP / Champions,1
+1000,19,30,4336.48,144.55,VIP / Champions,1
+1327,204,7,674.01,96.29,At-Risk / Lapsed,3
+1299,248,6,764.52,127.42,At-Risk / Lapsed,3
+1317,230,5,553.22,110.64,At-Risk / Lapsed,3
+1100,25,15,1606.1,107.07,Loyal Regulars,4
+1226,1,3,355.05,118.35,New / Low Value,2
+1192,40,6,2739.98,456.66,Big-Ticket Rare,0
+1300,229,5,929.87,185.97,At-Risk / Lapsed,3
+1218,7,2,273.3,136.65,New / Low Value,2
+1213,16,2,367.53,183.76,New / Low Value,2
+1103,45,19,1715.99,90.32,Loyal Regulars,4
+1171,89,6,2361.17,393.53,Big-Ticket Rare,0
+1098,27,18,2666.43,148.14,Loyal Regulars,4
+1036,17,37,4207.8,113.72,VIP / Champions,1
+1215,3,4,138.68,34.67,New / Low Value,2
+1061,14,28,4536.47,162.02,VIP / Champions,1
+1047,23,22,4156.3,188.92,VIP / Champions,1
+1032,15,26,4153.74,159.76,VIP / Champions,1
+1200,67,5,2204.76,440.95,Big-Ticket Rare,0
+1311,184,8,689.52,86.19,At-Risk / Lapsed,3
+1027,18,29,5338.08,184.07,VIP / Champions,1
+1275,17,2,301.08,150.54,New / Low Value,2
+1230,38,3,318.67,106.22,New / Low Value,2
+1260,27,2,233.44,116.72,New / Low Value,2
+1162,29,5,2916.39,583.28,Big-Ticket Rare,0
+1298,195,9,535.76,59.53,At-Risk / Lapsed,3
+1138,36,13,2312.75,177.9,Loyal Regulars,4
+1062,6,23,4849.83,210.86,VIP / Champions,1
+1135,41,17,1638.03,96.35,Loyal Regulars,4
+1128,30,18,1942.1,107.89,Loyal Regulars,4
+1008,11,28,4513.16,161.18,VIP / Champions,1
+1064,22,23,3373.4,146.67,VIP / Champions,1
+1014,1,24,4375.84,182.33,VIP / Champions,1
+1156,103,4,2717.81,679.45,Big-Ticket Rare,0
+1040,21,18,4575.4,254.19,VIP / Champions,1
+1320,334,6,754.57,125.76,At-Risk / Lapsed,3
+1284,227,6,649.28,108.21,At-Risk / Lapsed,3
+1216,28,2,214.56,107.28,New / Low Value,2
+1303,301,2,520.61,260.31,At-Risk / Lapsed,3
+1236,20,3,276.44,92.15,New / Low Value,2
+1207,48,4,2537.11,634.28,Big-Ticket Rare,0
+1212,18,2,336.92,168.46,New / Low Value,2
+1318,219,6,585.93,97.66,At-Risk / Lapsed,3
+1251,1,2,240.42,120.21,New / Low Value,2
+1340,237,6,986.79,164.46,At-Risk / Lapsed,3
+1319,273,6,734.83,122.47,At-Risk / Lapsed,3
+1269,24,4,254.64,63.66,New / Low Value,2
+1201,51,5,2835.73,567.15,Big-Ticket Rare,0
+1161,69,5,2392.36,478.47,Big-Ticket Rare,0
+1043,13,40,4489.48,112.24,VIP / Champions,1
+1217,21,6,257.72,42.95,New / Low Value,2
+1190,64,6,2927.18,487.86,Big-Ticket Rare,0
+1259,33,2,375.89,187.95,New / Low Value,2
+1105,31,16,1952.64,122.04,Loyal Regulars,4
+1053,20,21,3452.56,164.41,VIP / Champions,1
+1001,14,36,4984.29,138.45,VIP / Champions,1
+1049,1,32,3291.09,102.85,VIP / Champions,1
+1080,63,15,2081.77,138.78,Loyal Regulars,4
+1205,42,5,2344.39,468.88,Big-Ticket Rare,0
+1034,22,27,4366.01,161.7,VIP / Champions,1
+1263,25,5,247.34,49.47,New / Low Value,2
+1091,38,14,2074.3,148.16,Loyal Regulars,4
+1052,10,35,4328.46,123.67,VIP / Champions,1
+1264,8,2,239.9,119.95,New / Low Value,2
+1241,15,2,233.56,116.78,New / Low Value,2
+1013,1,25,4339.35,173.57,VIP / Champions,1
+1088,26,19,1934.19,101.8,Loyal Regulars,4
+1273,26,3,210.9,70.3,New / Low Value,2
+1166,77,6,2370.32,395.05,Big-Ticket Rare,0
+1343,278,5,642.3,128.46,At-Risk / Lapsed,3
+1134,23,14,2016.31,144.02,Loyal Regulars,4
+1306,233,4,829.04,207.26,At-Risk / Lapsed,3
+1335,249,9,964.8,107.2,At-Risk / Lapsed,3
+1243,15,2,238.4,119.2,New / Low Value,2
+1054,23,31,4303.91,138.84,VIP / Champions,1
+1050,18,32,3932.09,122.88,VIP / Champions,1
+1174,59,4,3118.77,779.69,Big-Ticket Rare,0
+1189,58,4,3348.02,837.01,Big-Ticket Rare,0
+1347,254,2,334.72,167.36,At-Risk / Lapsed,3
+1187,85,5,1977.67,395.53,Big-Ticket Rare,0
+1169,49,6,2171.96,361.99,Big-Ticket Rare,0
+1058,18,28,4234.93,151.25,VIP / Champions,1
+1048,18,34,3691.92,108.59,VIP / Champions,1
+1235,21,3,374.78,124.93,New / Low Value,2
+1252,17,2,410.23,205.11,New / Low Value,2
+1021,13,33,4672.25,141.58,VIP / Champions,1
+1313,187,6,512.16,85.36,At-Risk / Lapsed,3
+1160,78,5,2769.25,553.85,Big-Ticket Rare,0
+1276,23,3,419.55,139.85,New / Low Value,2
+1191,24,4,2572.21,643.05,Big-Ticket Rare,0
+1293,274,5,513.6,102.72,At-Risk / Lapsed,3
+1257,38,2,360.07,180.03,New / Low Value,2
+1308,250,6,859.91,143.32,At-Risk / Lapsed,3
+1149,35,3,2424.24,808.08,Big-Ticket Rare,0
+1130,52,13,2149.07,165.31,Loyal Regulars,4
+1151,29,7,3438.22,491.17,Big-Ticket Rare,0
+1099,45,15,1617.1,107.81,Loyal Regulars,4
+1087,22,17,1904.41,112.02,Loyal Regulars,4
+1330,257,7,598.52,85.5,At-Risk / Lapsed,3
+1214,10,2,335.96,167.98,New / Low Value,2
+1121,34,12,1690.22,140.85,Loyal Regulars,4
+1349,317,8,926.02,115.75,At-Risk / Lapsed,3
+1020,27,28,3615.19,129.11,VIP / Champions,1
+1188,59,6,1710.64,285.11,Big-Ticket Rare,4
+1071,49,19,2416.37,127.18,Loyal Regulars,4
+1106,29,19,2019.61,106.3,Loyal Regulars,4
+1270,16,2,159.0,79.5,New / Low Value,2
+1348,249,3,945.31,315.1,At-Risk / Lapsed,3
+1102,41,19,1156.64,60.88,Loyal Regulars,4
