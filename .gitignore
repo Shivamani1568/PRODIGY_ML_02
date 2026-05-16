@@ -1,0 +1,10 @@
+venv/
+env/
+.venv/
+__pycache__/
+*.py[cod]
+*.so
+.ipynb_checkpoints/
+.DS_Store
+.vscode/
+.idea/
